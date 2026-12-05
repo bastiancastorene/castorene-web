@@ -71,7 +71,7 @@ Portada, en orden:
 Orden reorganizado el 2026-11-19 para que lo esencial aparezca antes: qué investiga
 → cómo se explica → qué publicó. El hero ofrece tres caminos (`.hero-paths`:
 Investigación, Publicaciones, Divulgación) con cifras en el subtítulo: mantenlas
-al día con los totales (14 trabajos, 4 papers explicados). Cada tarjeta de
+al día con los totales (15 trabajos, 4 papers explicados). Cada tarjeta de
 investigación (`.rcard`) lista papers clave (`.keypapers`) con enlaces a
 `/publications#paper-SLUG` y la marca «Explicado» si hay resumen en Primo Físico;
 la asignación de papers a cada línea se hizo por título y tema. Junto a la foto del
@@ -224,7 +224,13 @@ Canvas `#energy`, especialmente sensible:
 9. Actualiza una tarjeta destacada solo si corresponde; no son la lista completa.
 10. Actualiza el mapa de interacciones según §7 y verifica referencias.
 
-Estado de referencia (2026-12-05): **14 trabajos = 11 artículos + 3 manuscritos/preprints**.
+Estado de referencia (2026-12-05): **15 trabajos = 11 artículos + 4 manuscritos/preprints**.
+Manuscrito añadido el 2026-12-05: *Entropic and thermoelastic reorganization across
+strain-driven chirality inversion in skyrmion textures* (9 autores, primer autor B. Castorene),
+enviado a Physical Review B según el autor. Sin PDF, DOI ni preprint; sin miniatura.
+Fecha de la novedad «Dec 2026» supuesta por la fecha del aviso. No está en `PUBLICATIONS`
+de `blog-interactions.js` (sin botones de reacción) para no mostrar reacciones que fallen
+hasta autorizar su slug en el backend.
 *Coupling-response thermodynamic density of states for bosonic working media* pasó de
 manuscrito a artículo: Phys. Rev. E 114, 054142 (nov. 2026), DOI 10.1103/6fs6-qfvt;
 slug `coupling-tdos` conservado. Miniatura nueva `badge-p10.jpg` (pág. 1 del PDF publicado,
