@@ -103,6 +103,11 @@ diagramas (`.is-diagram`, motor y Ising) convertidos a trazo claro sobre transpa
 por eso la franja es siempre oscura. Fuentes: Fig. 3 de PRE 111, 034118; mapa de Ce de
 Nano Letters (versión publicada, vía Primo Físico); Fig. 2 de Entropy 28, 821; ciclo
 crítico de Primo Físico. Mantener densidad ≥2 (ancho fuente ≥ 2 × ancho mostrado).
+El mapa de Ce de Hofstadter (1100×1267) se reextrajo el 2026-11-19 de la Fig. 2(a) en
+alta resolución del manuscrito local `01 Investigacion/Proyecto Mayhem/Proyecto
+principal/mipaper8.pdf` (pág. 9); coincide visualmente con la figura publicada.
+`group1.jpg` (equipo, 1200×525) queda bajo densidad 2 en pantallas retina: no hay un
+original mayor en las carpetas del usuario (probablemente está en su teléfono).
 Para añadir un resumen: copia un `<article class="xcard">`, usa los textos exactos de
 la entrada en Primo Físico y su URL canónica, y añade el mismo enlace en
 `publications.html` (ver §6). Flechas y puntos los genera `app.js`; sin JS es una fila
@@ -219,7 +224,13 @@ Canvas `#energy`, especialmente sensible:
 9. Actualiza una tarjeta destacada solo si corresponde; no son la lista completa.
 10. Actualiza el mapa de interacciones según §7 y verifica referencias.
 
-Estado de referencia: **14 trabajos = 10 artículos + 4 manuscritos/preprints**.
+Estado de referencia (2026-12-05): **14 trabajos = 11 artículos + 3 manuscritos/preprints**.
+*Coupling-response thermodynamic density of states for bosonic working media* pasó de
+manuscrito a artículo: Phys. Rev. E 114, 054142 (nov. 2026), DOI 10.1103/6fs6-qfvt;
+slug `coupling-tdos` conservado. Miniatura nueva `badge-p10.jpg` (pág. 1 del PDF publicado,
+copia local en `01 Investigacion/Proyecto Mayhem/Proyecto principal/6fs6-qfvt.pdf`);
+`badge-pp3.jpg` (insignia genérica «Preprint») queda sin uso. Sin enlace PDF: no hay
+preprint público y el PDF de APS no se aloja aquí.
 No sumar de nuevo un preprint que acaba de publicarse.
 
 Manuscrito añadido el 2026-10-27:
