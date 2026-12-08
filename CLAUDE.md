@@ -227,8 +227,9 @@ Canvas `#energy`, especialmente sensible:
 Estado de referencia (2026-12-05): **15 trabajos = 11 artículos + 4 manuscritos/preprints**.
 Manuscrito añadido el 2026-12-05: *Entropic and thermoelastic reorganization across
 strain-driven chirality inversion in skyrmion textures* (9 autores, primer autor B. Castorene),
-enviado a Physical Review B según el autor. Sin PDF, DOI ni preprint; sin miniatura.
-Fecha de la novedad «Dec 2026» supuesta por la fecha del aviso. No está en `PUBLICATIONS`
+enviado a Physical Review B según el autor. Preprint arXiv:2612.08969 (publicado el
+2026-12-05; título y 9 autores verificados con la API de arXiv), enlazado como PDF y abs;
+miniatura `badge-pp6.jpg` de su pág. 1. Novedad «Dec 2026», tipo Preprint. No está en `PUBLICATIONS`
 de `blog-interactions.js` (sin botones de reacción) para no mostrar reacciones que fallen
 hasta autorizar su slug en el backend.
 *Coupling-response thermodynamic density of states for bosonic working media* pasó de
