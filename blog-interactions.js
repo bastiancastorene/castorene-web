@@ -57,7 +57,7 @@
     'Ratio between Seebeck coefficient and entropy per particle as a tool for elementary charge determination':'seebeck-entropy',
     'Effects of magnetic anisotropy on three-qubit antiferromagnetic thermal machines':'three-qubit-machines',
     'Magnetic Stirling Cycle for Qubits with Anisotropy near the Quantum Critical Point':'magnetic-stirling',
-    'Equilibrium Thermodynamics of Non-Hermitian Dirac Fermions: Caloric and Magnetic Responses':'nh-dirac',
+    'Equilibrium thermodynamics of non-Hermitian Dirac fermions: Caloric and magnetic responses':'nh-dirac',
     'Entropy-weighted Berry curvature: A geometric diagnostic for bosonic topological transitions':'entropy-berry',
     'Coupling-response thermodynamic density of states for bosonic working media':'coupling-tdos',
     'Fundamental Work Scaling and Non-Extensivity in Critical Engines':'work-scaling',

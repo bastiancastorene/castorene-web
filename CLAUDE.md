@@ -224,7 +224,12 @@ Canvas `#energy`, especialmente sensible:
 9. Actualiza una tarjeta destacada solo si corresponde; no son la lista completa.
 10. Actualiza el mapa de interacciones según §7 y verifica referencias.
 
-Estado de referencia (2026-12-05): **15 trabajos = 11 artículos + 4 manuscritos/preprints**.
+Estado de referencia (2026-12-15): **15 trabajos = 12 artículos + 3 manuscritos/preprints**.
+*Equilibrium thermodynamics of non-Hermitian Dirac fermions: Caloric and magnetic responses*
+pasó de preprint a artículo: Phys. Rev. E 114, 064122 (dic. 2026), DOI 10.1103/cj6s-kgvq.
+Título con la capitalización de APS; clave de `PUBLICATIONS` actualizada, slug `nh-dirac`
+conservado. Conserva PDF y abs de arXiv:2608.04369. Miniatura `badge-p11.jpg` (pág. 1 del PDF
+publicado, copia local `01 Investigacion/Mis Papers/mipaper12.pdf`); `badge-pp5.jpg` sin uso.
 Manuscrito añadido el 2026-12-05: *Entropic and thermoelastic reorganization across
 strain-driven chirality inversion in skyrmion textures* (9 autores, primer autor B. Castorene),
 enviado a Physical Review B según el autor. Preprint arXiv:2612.08969 (publicado el
@@ -329,7 +334,7 @@ ni tokens privados. No deshabilites autenticación, captcha o permisos para
 resolver un error de integración.
 
 Caché: desde el 2026-11-19 todas las páginas cargan `styles.css?v=14` y
-`app.js?v=13`; publicaciones carga `blog-interactions.js?v=11`. Después de modificar
+`app.js?v=13`; publicaciones carga `blog-interactions.js?v=12` (desde el 2026-12-15). Después de modificar
 CSS/JS compartido, sube la versión en todas sus etiquetas de carga (incluida
 `card/index.html`); no asumas que una única página invalida toda la caché.
 
